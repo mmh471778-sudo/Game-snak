@@ -1,0 +1,42 @@
+body {
+    font-family: 'Tajawal', Arial, sans-serif;
+    background: #f9f9f9;
+    text-align: center;
+    direction: rtl;
+}
+
+#game-container {
+    display: inline-block;
+    background: #eee;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #bbb;
+}
+
+canvas {
+    background: #222;
+    display: block;
+    margin: 0 auto 15px auto;
+    border-radius: 7px;
+    box-shadow: 0 0 5px #000a;
+}
+
+#score {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+#restart-btn {
+    padding: 8px 25px;
+    background: #48bb78;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#restart-btn:hover {
+    background: #2f855a;
+}
